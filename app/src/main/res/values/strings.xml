@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">ToastHandler</string>
+    <string name="previous_day">Предыдущий день</string>
+    <string name="next_day">Следующий день</string>
+    <string name="open_calendar">Открыть календарь</string>
+    <string name="no_tasks_for_day">На этот день задач нет</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="add_button">Добавить</string>
+    <string name="task_title">Название</string>
+    <string name="task_description">Описание</string>
+    <string name="pick_date">Выбрать дату</string>
+    <string name="pick_time">Выбрать время</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="edit_task">Редактирование задачи</string>
+    <string name="new_task">Новая задача</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="date_and_time">Дата и время</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_date_asc">По времени (возрастание)</string>
+    <string name="sort_date_desc">По времени (убывание)</string>
+    <string name="sort_title_asc">По алфавиту (А-Я)</string>
+    <string name="sort_title_desc">По алфавиту (Я-А)</string>
+    <string name="title_required">Введите название задачи</string>
+    <string name="delete_task_title">Удалить задачу?</string>
+    <string name="delete_task_message">Это действие нельзя отменить.</string>
+    <string name="cancel">Отмена</string>
+</resources>
